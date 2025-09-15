@@ -56,5 +56,8 @@ Cette application permet de gérer les livres spirituels et uniformes des diffé
 
 1. **Cloner le repository**
 ```bash
-git clone https://github.com/votre-nom-utilisateur/eurd-librairie-ci.git
+git clone https://github.com/Donaldluc1/eurd-librairie-ci.git
 cd eurd-librairie-ci
+
+[![CI](https://github.com/Donaldluc1/eurd-librairie-ci/workflows/Laravel%20CI/badge.svg)](https://github.com/Donaldluc1/eurd-librairie-ci/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
