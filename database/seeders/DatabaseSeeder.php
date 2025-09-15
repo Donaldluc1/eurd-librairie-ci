@@ -6,6 +6,7 @@ use App\Models\Role;
 use App\Models\Group;
 use App\Models\Category;
 use App\Models\User;
+use App\Models\Article;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\Hash;
 
